@@ -1,4 +1,4 @@
-// Momentum strategy for the pump.fun bonding-curve replay.
+// Momentum strategy for the pump.fun bonding-curve replay — small-stake pacing variant.
 //
 // Every curve keeps a short rolling tape of its recorded trades. A curve becomes a buy when it is
 // mature (past minAge slots since its CreateEvent: fresh curves are mostly bundled launches that

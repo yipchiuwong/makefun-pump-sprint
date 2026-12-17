@@ -6,7 +6,7 @@ import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
 
 await runBot(createStrategy({
   ...DEFAULT_PARAMS,
-  stakeSol: 0.05, // backtest-optimal small stake
+  stakeSol: 0.05, // backtest-optimal small stake: preserve bankroll, rank on net PnL
   targetCoins: 30,
   targetFills: 260,
   paceSecs: 12_600,
